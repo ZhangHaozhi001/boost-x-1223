@@ -1,8 +1,8 @@
 # Boost X Daily Entry
 
-![make.fun](https://img.shields.io/badge/make.fun-Boost%20X%20Daily-blue)
-![License: MIT](https://img.shields.io/badge/License-MIT-green)
-![Node 22](https://img.shields.io/badge/Node-22-brightgreen)
+[![make.fun · boost-x-daily-20261222-2000](https://make.fun/badge/boost-x-daily-20261222-2000.svg)](https://make.fun/bounty/boost-x-daily-20261222-2000?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261222-2000)
+[![rank](https://make.fun/badge/boost-x-daily-20261222-2000/ZhangHaozhi001/boost-x-1223/rank.svg)](https://make.fun/bounty/boost-x-daily-20261222-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261222-2000)
+[![reward](https://make.fun/badge/boost-x-daily-20261222-2000/ZhangHaozhi001/boost-x-1223/reward.svg)](https://make.fun/bounty/boost-x-daily-20261222-2000?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261222-2000)
 
 Entry for the make.fun bounty "Boost make.fun's newest posts on X"
 (`boost-x-daily-20261222-2000`), prize pool $100.00 USD for the top 50.
